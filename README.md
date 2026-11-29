@@ -69,4 +69,4 @@ The notebooks pull fresh data from Basketball Reference. Responses are cached in
 ---
 
 Built by **Ryan Bajaj**, MS Business Analytics & Information Management, Purdue University (2027).
-[YouTube](https://www.youtube.com/@corner3merchant) · [LinkedIn](https://www.linkedin.com/in/<your-handle>)
+[YouTube](https://www.youtube.com/@corner3merchant) · [LinkedIn](https://www.linkedin.com/in/ryan-bajaj-a1748b1b5/)
