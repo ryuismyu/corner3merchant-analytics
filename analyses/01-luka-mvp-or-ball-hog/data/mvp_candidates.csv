@@ -1,0 +1,4 @@
+player,team,gp,bpm,obpm,dbpm,net_on,net_off,wins,losses,usg_pct,rts,tov_pct,ast_pct
+Luka Dončić,LAL,16,7.8,7.7,0.1,13.7,-6.3,15,3,40.44,4.65,14.7,39.9
+Shai Gilgeous-Alexander,OKC,17,7.9,7.7,0.2,6.2,-3.6,10,8,37.05,1.05,7.4,25.3
+Victor Wembanyama,SAS,17,16.299999999999997,11.2,5.1,28.7,-12.5,15,3,35.95,5.45,8.4,20.6
