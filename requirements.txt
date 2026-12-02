@@ -6,3 +6,4 @@ requests>=2.31
 lxml>=4.9
 pytest>=7.0
 jupyter
+pyarrow>=14.0

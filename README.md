@@ -1,6 +1,6 @@
 # Corner 3 Merchant: NBA debates, settled with data
 
-The analysis code behind **[Corner 3 Merchant](https://www.youtube.com/@corner3merchant)**, a YouTube channel that takes a common NBA argument, turns it into questions the data can answer, and lands on a verdict.
+The analysis code behind **[Corner 3 Merchant](https://www.youtube.com/@corner3merchant)**, a YouTube channel that takes a common NBA argument, turns it into questions the data can answer, and lands on a verdict. The repo also holds standalone modeling projects.
 
 Each analysis follows the same workflow:
 
@@ -12,10 +12,11 @@ Each analysis follows the same workflow:
 
 ## Analyses
 
-| # | Question | Verdict | Write-up | Video |
-|---|---|---|---|---|
-| 01 | Is Luka Dončić a ball hog or the MVP? | Not a ball hog; MVP case strong but contested | [Case study](analyses/01-luka-mvp-or-ball-hog/README.md) | [Watch](https://www.youtube.com/watch?v=hbE7_VUpUGM) |
-| 02 | Sixers: Finals bound or second-round exit? | *In progress* | | |
+| # | Type | Question | Verdict | Write-up | Video |
+|---|---|---|---|---|---|
+| 01 | Video analysis | Is Luka Dončić a ball hog or the MVP? | Not a ball hog; MVP case strong but contested | [Case study](analyses/01-luka-mvp-or-ball-hog/README.md) | [Watch](https://www.youtube.com/watch?v=hbE7_VUpUGM) |
+| 02 | Project | Expected FG%: how likely is an average player to make a given shot, and who beats that? | *In progress* (data cleaning and EDA done, modeling next) | [Project README](analyses/02-shot-quality-model/README.md) | n/a |
+| 03 | Video analysis | Sixers: Finals bound or second-round exit? | *Planned* | | |
 
 ![Usage vs efficiency](analyses/01-luka-mvp-or-ball-hog/charts/01_usage_vs_efficiency.png)
 
@@ -33,6 +34,9 @@ analyses/
     data/                Tidy CSV snapshots used by the charts
     charts.py            Builds every chart from data/
     charts/              Output PNGs
+  02-shot-quality-model/
+    notebooks/           Data cleaning, EDA, feature decisions
+    data/                Local only (raw shot files are not committed)
 fonts/                   Barlow (SIL Open Font License)
 ```
 
@@ -47,7 +51,7 @@ pytest                                            # run the tests
 python analyses/01-luka-mvp-or-ball-hog/charts.py # rebuild the charts from the data snapshots
 ```
 
-The notebooks pull fresh data from Basketball Reference. Responses are cached in `.cache/`, and requests wait 4 seconds between calls to stay within the site's rate limits.
+The analysis 01 notebooks pull fresh data from Basketball Reference. Responses are cached in `.cache/`, and requests wait 4 seconds between calls to stay within the site's rate limits.
 
 ## Metrics used
 
