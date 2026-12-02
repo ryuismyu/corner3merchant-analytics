@@ -15,10 +15,13 @@ Each analysis follows the same workflow:
 | # | Type | Question | Verdict | Write-up | Video |
 |---|---|---|---|---|---|
 | 01 | Video analysis | Is Luka Dončić a ball hog or the MVP? | Not a ball hog; MVP case strong but contested | [Case study](analyses/01-luka-mvp-or-ball-hog/README.md) | [Watch](https://www.youtube.com/watch?v=hbE7_VUpUGM) |
-| 02 | Project | Expected FG%: how likely is an average player to make a given shot, and who beats that? | *In progress* (data cleaning and EDA done, modeling next) | [Project README](analyses/02-shot-quality-model/README.md) | n/a |
+| 02 | Project | Expected FG%: how likely is an average player to make a given shot, and who beats that? | Complete (v1). Gradient boosting model, 0.6416 log loss and 0.653 AUC on a season it never saw | [Project README](analyses/02-shot-quality-model/README.md) | n/a |
 | 03 | Video analysis | Sixers: Finals bound or second-round exit? | *Planned* | | |
 
-![Usage vs efficiency](analyses/01-luka-mvp-or-ball-hog/charts/01_usage_vs_efficiency.png)
+### Latest: Expected FG% shot quality model
+A model that rates the **shot, not the shooter**, trained on 2021-22 to 2023-24 and tested on the 2024-25 season it never saw. Its average prediction is 46.58% against an actual 46.84%. Shot-making (actual minus expected FG%) separates players who make hard shots from players who take easy ones. The chart shows Nikola Jokić's 2024-25 shots: 58.5% actual vs 46.9% expected. [Full write-up](analyses/02-shot-quality-model/README.md)
+
+![Nikola Jokić shot chart, 2024-25](analyses/02-shot-quality-model/charts/shot_chart_jokic.png)
 
 ## Repository structure
 
@@ -35,7 +38,8 @@ analyses/
     charts.py            Builds every chart from data/
     charts/              Output PNGs
   02-shot-quality-model/
-    notebooks/           Data cleaning, EDA, feature decisions
+    notebooks/           Data cleaning, EDA, feature decisions, model, leaderboards
+    charts/              Calibration plots and shot chart
     data/                Local only (raw shot files are not committed)
 fonts/                   Barlow (SIL Open Font License)
 ```
@@ -53,7 +57,7 @@ python analyses/01-luka-mvp-or-ball-hog/charts.py # rebuild the charts from the 
 
 The analysis 01 notebooks pull fresh data from Basketball Reference. Responses are cached in `.cache/`, and requests wait 4 seconds between calls to stay within the site's rate limits.
 
-## Metrics used
+## Metrics used (analysis 01)
 
 | Metric | Definition | Why it's used |
 |---|---|---|
@@ -68,7 +72,7 @@ The analysis 01 notebooks pull fresh data from Basketball Reference. Responses a
 
 ## Data sources
 
-[Basketball Reference](https://www.basketball-reference.com) (usage, advanced stats, game logs, on/off, BPM) · [pbpstats](https://www.pbpstats.com) (WOWY) · [NBA.com](https://www.nba.com/stats) (defensive tracking) · preseason sportsbook win totals.
+[Basketball Reference](https://www.basketball-reference.com) (usage, advanced stats, game logs, on/off, BPM) · [pbpstats](https://www.pbpstats.com) (WOWY) · [NBA.com](https://www.nba.com/stats) (defensive tracking) · preseason sportsbook win totals. Analysis 02 uses shot-level NBA.com data from the public [DomSamangy/NBA_Shots_04_25](https://github.com/DomSamangy/NBA_Shots_04_25) dataset.
 
 ---
 
