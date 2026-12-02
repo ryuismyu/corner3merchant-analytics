@@ -69,6 +69,19 @@
 
 **Verdict:** Not a ball hog. Wemby leads every impact number, but a 16.3 BPM would beat the all-time record by more than two points, and I expect it to come down. On load, playmaking and wins above expectation, I'd take Luka. That last call is a judgment, not something the data proves. It's laid out here so you can weigh it differently.
 
+## Metric definitions
+
+| Metric | Definition | Why it's used |
+|---|---|---|
+| **Usage %** | Share of team plays ending with the player (shot, free throws, turnover) while on the floor | Measures how ball-dominant a player is |
+| **TS%** | PTS / (2 × (FGA + 0.44 × FTA)) | Scoring efficiency including 3s and free throws |
+| **rTS%** | Player TS% − league TS% that season (pct. points) | Makes efficiency comparable across eras |
+| **AST% / TOV%** | Share of teammate baskets assisted / turnovers per 100 plays | Creation vs ball security |
+| **WOWY** | Teammate TS% with vs without the player (minimum minutes in both) | Does the player help or hurt teammates' shooting? |
+| **On/off net rating** | Team point differential per 100 possessions with the player on vs off | Team impact, unadjusted for lineups |
+| **BPM** | Box Plus/Minus: estimated points added per 100 possessions vs average | All-in-one impact from the box score |
+| **DIFF%** | Opponent FG% when he's the closest defender, minus their usual FG% | Individual shot defense from player tracking |
+
 ## Limitations
 
 - **Small sample.** ~20 games of 2026-27 are compared against full seasons. Current-season numbers, especially on/off and defensive tracking, are noisy and will move.

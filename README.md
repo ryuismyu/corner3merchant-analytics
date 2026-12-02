@@ -55,20 +55,9 @@ pytest                                            # run the tests
 python analyses/01-luka-mvp-or-ball-hog/charts.py # rebuild the charts from the data snapshots
 ```
 
+Analysis 02 runs from notebooks. The raw shot files are not committed, so see [its README](analyses/02-shot-quality-model/README.md) for the data download and the run order.
+
 The analysis 01 notebooks pull fresh data from Basketball Reference. Responses are cached in `.cache/`, and requests wait 4 seconds between calls to stay within the site's rate limits.
-
-## Metrics used (analysis 01)
-
-| Metric | Definition | Why it's used |
-|---|---|---|
-| **Usage %** | Share of team plays ending with the player (shot, free throws, turnover) while on the floor | Measures how ball-dominant a player is |
-| **TS%** | PTS / (2 × (FGA + 0.44 × FTA)) | Scoring efficiency including 3s and free throws |
-| **rTS%** | Player TS% − league TS% that season (pct. points) | Makes efficiency comparable across eras |
-| **AST% / TOV%** | Share of teammate baskets assisted / turnovers per 100 plays | Creation vs ball security |
-| **WOWY** | Teammate TS% with vs without the player (minimum minutes in both) | Does the player help or hurt teammates' shooting? |
-| **On/off net rating** | Team point differential per 100 possessions with the player on vs off | Team impact, unadjusted for lineups |
-| **BPM** | Box Plus/Minus: estimated points added per 100 possessions vs average | All-in-one impact from the box score |
-| **DIFF%** | Opponent FG% when he's the closest defender, minus their usual FG% | Individual shot defense from player tracking |
 
 ## Data sources
 
