@@ -7,3 +7,4 @@ lxml>=4.9
 pytest>=7.0
 jupyter
 pyarrow>=14.0
+scikit-learn>=1.3
