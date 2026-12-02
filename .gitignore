@@ -6,3 +6,6 @@ __pycache__/
 venv/
 .DS_Store
 .vscode/
+CLAUDE.md
+analyses/*/data/*.parquet
+analyses/*/data/NBA_*_Shots.csv
