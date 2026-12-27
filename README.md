@@ -16,7 +16,7 @@ Each analysis follows the same workflow:
 |---|---|---|---|---|---|
 | 01 | Video analysis | Is Luka Dončić a ball hog or the MVP? | Not a ball hog; MVP case strong but contested | [Case study](analyses/01-luka-mvp-or-ball-hog/README.md) | [Watch](https://www.youtube.com/watch?v=hbE7_VUpUGM) |
 | 02 | Project | Expected FG%: how likely is an average player to make a given shot, and who beats that? | Complete (v1). Gradient boosting model, 0.6416 log loss and 0.653 AUC on a season it never saw | [Project README](analyses/02-shot-quality-model/README.md) | n/a |
-| 03 | Video analysis | Sixers: Finals bound or second-round exit? | *Planned* | | |
+| 03 | Video analysis | Sixers: Finals bound or second-round exit? | Finals bound | [Case study](analyses/03-sixers-finals-or-second-round/README.md) | [Watch](https://www.youtube.com/watch?v=ok7_bNXZmA0) |
 
 ### Latest: Expected FG% shot quality model
 A model that rates the **shot, not the shooter**, trained on 2021-22 to 2023-24 and tested on the 2024-25 season it never saw. Its average prediction is 46.58% against an actual 46.84%. Shot-making (actual minus expected FG%) separates players who make hard shots from players who take easy ones. The chart shows Nikola Jokić's 2024-25 shots: 58.5% actual vs 46.9% expected. [Full write-up](analyses/02-shot-quality-model/README.md)
@@ -41,6 +41,8 @@ analyses/
     notebooks/           Data cleaning, EDA, feature decisions, model, leaderboards
     charts/              Calibration plots and shot chart
     data/                Local only (raw shot files are not committed)
+  03-sixers-finals-or-second-round/
+    README.md            Stats gathered by hand (no code), verdict and video link
 fonts/                   Barlow (SIL Open Font License)
 ```
 
